@@ -135,6 +135,27 @@
                         {
                             "rank": 7,
                             "team": {
+                                "name": "Swansea City"
+                            },
+                            "points": 30,
+                            "goalsDiff": 6,
+                            "form": "WLLDLW",
+                            "all": {
+                                "played": 18,
+                                "win": 9,
+                                "draw": 3,
+                                "lose": 6,
+                                "goals": {
+                                    "for": 28,
+                                    "against": 22
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Norwich City (H)"
+                        },
+                        {
+                            "rank": 8,
+                            "team": {
                                 "name": "Queens Park Rangers"
                             },
                             "points": 29,
@@ -154,7 +175,7 @@
                             "nextUp": "West Ham United (A)"
                         },
                         {
-                            "rank": 8,
+                            "rank": 9,
                             "team": {
                                 "name": "Blackburn Rovers"
                             },
@@ -175,7 +196,7 @@
                             "nextUp": "Cardiff City (H)"
                         },
                         {
-                            "rank": 9,
+                            "rank": 10,
                             "team": {
                                 "name": "West Ham United"
                             },
@@ -196,7 +217,7 @@
                             "nextUp": "Queens Park Rangers (H)"
                         },
                         {
-                            "rank": 10,
+                            "rank": 11,
                             "team": {
                                 "name": "Sheffield United"
                             },
@@ -215,27 +236,6 @@
                             },
                             "highlight": false,
                             "nextUp": "Lincoln City (H)"
-                        },
-                        {
-                            "rank": 11,
-                            "team": {
-                                "name": "Swansea City"
-                            },
-                            "points": 27,
-                            "goalsDiff": 3,
-                            "form": "LWLLDL",
-                            "all": {
-                                "played": 17,
-                                "win": 8,
-                                "draw": 3,
-                                "lose": 6,
-                                "goals": {
-                                    "for": 25,
-                                    "against": 22
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Norwich City (H)"
                         },
                         {
                             "rank": 12,
@@ -366,27 +366,6 @@
                         {
                             "rank": 18,
                             "team": {
-                                "name": "Cardiff City"
-                            },
-                            "points": 18,
-                            "goalsDiff": -5,
-                            "form": "WLDWLL",
-                            "all": {
-                                "played": 17,
-                                "win": 4,
-                                "draw": 6,
-                                "lose": 7,
-                                "goals": {
-                                    "for": 28,
-                                    "against": 33
-                                }
-                            },
-                            "highlight": true,
-                            "nextUp": "Blackburn Rovers (A)"
-                        },
-                        {
-                            "rank": 19,
-                            "team": {
                                 "name": "Millwall"
                             },
                             "points": 18,
@@ -404,6 +383,27 @@
                             },
                             "highlight": false,
                             "nextUp": "Preston North End (A)"
+                        },
+                        {
+                            "rank": 19,
+                            "team": {
+                                "name": "Cardiff City"
+                            },
+                            "points": 18,
+                            "goalsDiff": -8,
+                            "form": "LDWLLL",
+                            "all": {
+                                "played": 18,
+                                "win": 4,
+                                "draw": 6,
+                                "lose": 8,
+                                "goals": {
+                                    "for": 28,
+                                    "against": 36
+                                }
+                            },
+                            "highlight": true,
+                            "nextUp": "Blackburn Rovers (A)"
                         },
                         {
                             "rank": 20,
