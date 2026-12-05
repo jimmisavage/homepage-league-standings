@@ -177,6 +177,48 @@
                         {
                             "rank": 9,
                             "team": {
+                                "name": "West Ham United"
+                            },
+                            "points": 28,
+                            "goalsDiff": 14,
+                            "form": "DLDLWD",
+                            "all": {
+                                "played": 19,
+                                "win": 7,
+                                "draw": 7,
+                                "lose": 5,
+                                "goals": {
+                                    "for": 40,
+                                    "against": 26
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Cardiff City (A)"
+                        },
+                        {
+                            "rank": 10,
+                            "team": {
+                                "name": "Sheffield United"
+                            },
+                            "points": 28,
+                            "goalsDiff": 6,
+                            "form": "WLWDDD",
+                            "all": {
+                                "played": 19,
+                                "win": 7,
+                                "draw": 7,
+                                "lose": 5,
+                                "goals": {
+                                    "for": 28,
+                                    "against": 22
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Preston North End (A)"
+                        },
+                        {
+                            "rank": 11,
+                            "team": {
                                 "name": "Blackburn Rovers"
                             },
                             "points": 28,
@@ -194,48 +236,6 @@
                             },
                             "highlight": false,
                             "nextUp": "Stoke City (H)"
-                        },
-                        {
-                            "rank": 10,
-                            "team": {
-                                "name": "West Ham United"
-                            },
-                            "points": 27,
-                            "goalsDiff": 14,
-                            "form": "LDLDLW",
-                            "all": {
-                                "played": 18,
-                                "win": 7,
-                                "draw": 6,
-                                "lose": 5,
-                                "goals": {
-                                    "for": 39,
-                                    "against": 25
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Cardiff City (A)"
-                        },
-                        {
-                            "rank": 11,
-                            "team": {
-                                "name": "Sheffield United"
-                            },
-                            "points": 27,
-                            "goalsDiff": 6,
-                            "form": "WWLWDD",
-                            "all": {
-                                "played": 18,
-                                "win": 7,
-                                "draw": 6,
-                                "lose": 5,
-                                "goals": {
-                                    "for": 27,
-                                    "against": 21
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Preston North End (A)"
                         },
                         {
                             "rank": 12,
