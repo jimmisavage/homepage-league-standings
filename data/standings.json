@@ -452,17 +452,17 @@
                             "team": {
                                 "name": "Burnley"
                             },
-                            "points": 14,
+                            "points": 15,
                             "goalsDiff": -10,
-                            "form": "DDLDLW",
+                            "form": "DLDLWD",
                             "all": {
-                                "played": 18,
+                                "played": 19,
                                 "win": 2,
-                                "draw": 8,
+                                "draw": 9,
                                 "lose": 8,
                                 "goals": {
-                                    "for": 25,
-                                    "against": 35
+                                    "for": 26,
+                                    "against": 36
                                 }
                             },
                             "highlight": false,
@@ -473,17 +473,17 @@
                             "team": {
                                 "name": "Preston North End"
                             },
-                            "points": 13,
+                            "points": 14,
                             "goalsDiff": -13,
-                            "form": "LLWDWD",
+                            "form": "LWDWDD",
                             "all": {
-                                "played": 18,
+                                "played": 19,
                                 "win": 3,
-                                "draw": 4,
+                                "draw": 5,
                                 "lose": 11,
                                 "goals": {
-                                    "for": 19,
-                                    "against": 32
+                                    "for": 20,
+                                    "against": 33
                                 }
                             },
                             "highlight": false,
