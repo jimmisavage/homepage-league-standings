@@ -156,6 +156,27 @@
                         {
                             "rank": 8,
                             "team": {
+                                "name": "Bolton Wanderers"
+                            },
+                            "points": 30,
+                            "goalsDiff": -5,
+                            "form": "DLWWWW",
+                            "all": {
+                                "played": 21,
+                                "win": 9,
+                                "draw": 3,
+                                "lose": 9,
+                                "goals": {
+                                    "for": 32,
+                                    "against": 37
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Charlton Athletic (A)"
+                        },
+                        {
+                            "rank": 9,
+                            "team": {
                                 "name": "Sheffield United"
                             },
                             "points": 29,
@@ -175,7 +196,7 @@
                             "nextUp": "Preston North End (A)"
                         },
                         {
-                            "rank": 9,
+                            "rank": 10,
                             "team": {
                                 "name": "Queens Park Rangers"
                             },
@@ -196,28 +217,28 @@
                             "nextUp": "Burnley (H)"
                         },
                         {
-                            "rank": 10,
+                            "rank": 11,
                             "team": {
                                 "name": "Wrexham"
                             },
                             "points": 29,
-                            "goalsDiff": 2,
-                            "form": "DWDWDW",
+                            "goalsDiff": 1,
+                            "form": "WDWDWL",
                             "all": {
-                                "played": 20,
+                                "played": 21,
                                 "win": 7,
                                 "draw": 8,
-                                "lose": 5,
+                                "lose": 6,
                                 "goals": {
                                     "for": 24,
-                                    "against": 22
+                                    "against": 23
                                 }
                             },
                             "highlight": false,
                             "nextUp": "Middlesbrough (H)"
                         },
                         {
-                            "rank": 11,
+                            "rank": 12,
                             "team": {
                                 "name": "Portsmouth"
                             },
@@ -238,7 +259,7 @@
                             "nextUp": "Swansea City (H)"
                         },
                         {
-                            "rank": 12,
+                            "rank": 13,
                             "team": {
                                 "name": "Blackburn Rovers"
                             },
@@ -259,7 +280,7 @@
                             "nextUp": "Stoke City (H)"
                         },
                         {
-                            "rank": 13,
+                            "rank": 14,
                             "team": {
                                 "name": "West Ham United"
                             },
@@ -280,7 +301,7 @@
                             "nextUp": "Cardiff City (A)"
                         },
                         {
-                            "rank": 14,
+                            "rank": 15,
                             "team": {
                                 "name": "Norwich City"
                             },
@@ -299,27 +320,6 @@
                             },
                             "highlight": false,
                             "nextUp": "Derby County (A)"
-                        },
-                        {
-                            "rank": 15,
-                            "team": {
-                                "name": "Bolton Wanderers"
-                            },
-                            "points": 27,
-                            "goalsDiff": -6,
-                            "form": "LDLWWW",
-                            "all": {
-                                "played": 20,
-                                "win": 8,
-                                "draw": 3,
-                                "lose": 9,
-                                "goals": {
-                                    "for": 31,
-                                    "against": 37
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Charlton Athletic (A)"
                         },
                         {
                             "rank": 16,
