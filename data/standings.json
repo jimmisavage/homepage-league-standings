@@ -240,6 +240,27 @@
                         {
                             "rank": 12,
                             "team": {
+                                "name": "Norwich City"
+                            },
+                            "points": 29,
+                            "goalsDiff": 9,
+                            "form": "WWDDDD",
+                            "all": {
+                                "played": 21,
+                                "win": 8,
+                                "draw": 5,
+                                "lose": 8,
+                                "goals": {
+                                    "for": 41,
+                                    "against": 32
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Derby County (A)"
+                        },
+                        {
+                            "rank": 13,
+                            "team": {
                                 "name": "Wrexham"
                             },
                             "points": 29,
@@ -259,7 +280,7 @@
                             "nextUp": "Middlesbrough (H)"
                         },
                         {
-                            "rank": 13,
+                            "rank": 14,
                             "team": {
                                 "name": "Portsmouth"
                             },
@@ -280,7 +301,7 @@
                             "nextUp": "Swansea City (H)"
                         },
                         {
-                            "rank": 14,
+                            "rank": 15,
                             "team": {
                                 "name": "Blackburn Rovers"
                             },
@@ -299,27 +320,6 @@
                             },
                             "highlight": false,
                             "nextUp": "Stoke City (H)"
-                        },
-                        {
-                            "rank": 15,
-                            "team": {
-                                "name": "Norwich City"
-                            },
-                            "points": 28,
-                            "goalsDiff": 9,
-                            "form": "WWDDDD",
-                            "all": {
-                                "played": 20,
-                                "win": 8,
-                                "draw": 4,
-                                "lose": 8,
-                                "goals": {
-                                    "for": 39,
-                                    "against": 30
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Derby County (A)"
                         },
                         {
                             "rank": 16,
@@ -389,17 +389,17 @@
                             "team": {
                                 "name": "Lincoln City"
                             },
-                            "points": 19,
+                            "points": 20,
                             "goalsDiff": -15,
                             "form": "LLLDLW",
                             "all": {
-                                "played": 20,
+                                "played": 21,
                                 "win": 5,
-                                "draw": 4,
+                                "draw": 5,
                                 "lose": 11,
                                 "goals": {
-                                    "for": 19,
-                                    "against": 34
+                                    "for": 21,
+                                    "against": 36
                                 }
                             },
                             "highlight": false,
