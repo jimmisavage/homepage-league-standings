@@ -34,7 +34,7 @@
                             },
                             "points": 42,
                             "goalsDiff": 16,
-                            "form": "DWWDWW",
+                            "form": "WWDWWD",
                             "all": {
                                 "played": 21,
                                 "win": 12,
@@ -95,16 +95,16 @@
                             "team": {
                                 "name": "Birmingham City"
                             },
-                            "points": 34,
-                            "goalsDiff": 12,
-                            "form": "WLWLLD",
+                            "points": 36,
+                            "goalsDiff": 13,
+                            "form": "LWLLDW",
                             "all": {
                                 "played": 21,
-                                "win": 9,
-                                "draw": 7,
+                                "win": 10,
+                                "draw": 6,
                                 "lose": 5,
                                 "goals": {
-                                    "for": 36,
+                                    "for": 37,
                                     "against": 24
                                 }
                             },
@@ -118,7 +118,7 @@
                             },
                             "points": 34,
                             "goalsDiff": 7,
-                            "form": "LDLWWL",
+                            "form": "DLWWLD",
                             "all": {
                                 "played": 21,
                                 "win": 10,
@@ -138,8 +138,8 @@
                                 "name": "Southampton"
                             },
                             "points": 32,
-                            "goalsDiff": 13,
-                            "form": "LWDWLD",
+                            "goalsDiff": 12,
+                            "form": "WDWLDL",
                             "all": {
                                 "played": 21,
                                 "win": 10,
@@ -147,7 +147,7 @@
                                 "lose": 5,
                                 "goals": {
                                     "for": 37,
-                                    "against": 24
+                                    "against": 25
                                 }
                             },
                             "highlight": false,
@@ -160,7 +160,7 @@
                             },
                             "points": 32,
                             "goalsDiff": 9,
-                            "form": "LWDDDD",
+                            "form": "WDDDDW",
                             "all": {
                                 "played": 21,
                                 "win": 8,
@@ -202,7 +202,7 @@
                             },
                             "points": 31,
                             "goalsDiff": 14,
-                            "form": "LDLWDL",
+                            "form": "DLWDLW",
                             "all": {
                                 "played": 21,
                                 "win": 8,
@@ -218,27 +218,6 @@
                         },
                         {
                             "rank": 11,
-                            "team": {
-                                "name": "Portsmouth"
-                            },
-                            "points": 30,
-                            "goalsDiff": 1,
-                            "form": "LDWLLW",
-                            "all": {
-                                "played": 21,
-                                "win": 8,
-                                "draw": 6,
-                                "lose": 7,
-                                "goals": {
-                                    "for": 23,
-                                    "against": 22
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Swansea City (H)"
-                        },
-                        {
-                            "rank": 12,
                             "team": {
                                 "name": "Bolton Wanderers"
                             },
@@ -259,7 +238,7 @@
                             "nextUp": "Charlton Athletic (A)"
                         },
                         {
-                            "rank": 13,
+                            "rank": 12,
                             "team": {
                                 "name": "Wrexham"
                             },
@@ -280,13 +259,34 @@
                             "nextUp": "Middlesbrough (H)"
                         },
                         {
+                            "rank": 13,
+                            "team": {
+                                "name": "Portsmouth"
+                            },
+                            "points": 29,
+                            "goalsDiff": 0,
+                            "form": "DWLLWL",
+                            "all": {
+                                "played": 21,
+                                "win": 8,
+                                "draw": 5,
+                                "lose": 8,
+                                "goals": {
+                                    "for": 23,
+                                    "against": 23
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Swansea City (H)"
+                        },
+                        {
                             "rank": 14,
                             "team": {
                                 "name": "Blackburn Rovers"
                             },
                             "points": 29,
                             "goalsDiff": -2,
-                            "form": "WDWWLD",
+                            "form": "DWWLDL",
                             "all": {
                                 "played": 21,
                                 "win": 8,
@@ -327,15 +327,15 @@
                                 "name": "Cardiff City"
                             },
                             "points": 25,
-                            "goalsDiff": -5,
-                            "form": "WLLLWD",
+                            "goalsDiff": -4,
+                            "form": "LLLWDW",
                             "all": {
                                 "played": 21,
                                 "win": 6,
                                 "draw": 7,
                                 "lose": 8,
                                 "goals": {
-                                    "for": 35,
+                                    "for": 36,
                                     "against": 40
                                 }
                             },
@@ -349,7 +349,7 @@
                             },
                             "points": 24,
                             "goalsDiff": -9,
-                            "form": "WLWLWL",
+                            "form": "LWLWLD",
                             "all": {
                                 "played": 21,
                                 "win": 6,
@@ -370,7 +370,7 @@
                             },
                             "points": 23,
                             "goalsDiff": -6,
-                            "form": "LLLLWD",
+                            "form": "LLLWDD",
                             "all": {
                                 "played": 21,
                                 "win": 6,
@@ -412,7 +412,7 @@
                             },
                             "points": 19,
                             "goalsDiff": -18,
-                            "form": "LLDLLL",
+                            "form": "LDLLLL",
                             "all": {
                                 "played": 21,
                                 "win": 5,
@@ -433,7 +433,7 @@
                             },
                             "points": 18,
                             "goalsDiff": -17,
-                            "form": "WLLDDW",
+                            "form": "LLDDWW",
                             "all": {
                                 "played": 21,
                                 "win": 4,
@@ -475,7 +475,7 @@
                             },
                             "points": 16,
                             "goalsDiff": -13,
-                            "form": "LDLWDD",
+                            "form": "DLWDDL",
                             "all": {
                                 "played": 21,
                                 "win": 2,
