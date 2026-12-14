@@ -244,7 +244,7 @@
                             },
                             "points": 29,
                             "goalsDiff": 9,
-                            "form": "WWDDDD",
+                            "form": "WDDDDD",
                             "all": {
                                 "played": 21,
                                 "win": 8,
@@ -391,7 +391,7 @@
                             },
                             "points": 20,
                             "goalsDiff": -15,
-                            "form": "LLLDLW",
+                            "form": "LLDLWD",
                             "all": {
                                 "played": 21,
                                 "win": 5,
