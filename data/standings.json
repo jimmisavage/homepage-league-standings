@@ -51,6 +51,27 @@
                         {
                             "rank": 3,
                             "team": {
+                                "name": "West Bromwich Albion"
+                            },
+                            "points": 42,
+                            "goalsDiff": 14,
+                            "form": "WWWDLW",
+                            "all": {
+                                "played": 22,
+                                "win": 12,
+                                "draw": 6,
+                                "lose": 4,
+                                "goals": {
+                                    "for": 34,
+                                    "against": 20
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Southampton (H)"
+                        },
+                        {
+                            "rank": 4,
+                            "team": {
                                 "name": "Stoke City"
                             },
                             "points": 41,
@@ -68,27 +89,6 @@
                             },
                             "highlight": false,
                             "nextUp": "Blackburn Rovers (A)"
-                        },
-                        {
-                            "rank": 4,
-                            "team": {
-                                "name": "West Bromwich Albion"
-                            },
-                            "points": 39,
-                            "goalsDiff": 12,
-                            "form": "DWWWDL",
-                            "all": {
-                                "played": 21,
-                                "win": 11,
-                                "draw": 6,
-                                "lose": 4,
-                                "goals": {
-                                    "for": 32,
-                                    "against": 20
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Southampton (H)"
                         },
                         {
                             "rank": 5,
@@ -159,16 +159,16 @@
                                 "name": "Sheffield United"
                             },
                             "points": 32,
-                            "goalsDiff": 9,
-                            "form": "WDDDDW",
+                            "goalsDiff": 7,
+                            "form": "DDDDWL",
                             "all": {
-                                "played": 21,
+                                "played": 22,
                                 "win": 8,
                                 "draw": 8,
-                                "lose": 5,
+                                "lose": 6,
                                 "goals": {
                                     "for": 33,
-                                    "against": 24
+                                    "against": 26
                                 }
                             },
                             "highlight": false,
