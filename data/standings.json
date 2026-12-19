@@ -13,7 +13,7 @@
                             },
                             "points": 45,
                             "goalsDiff": 17,
-                            "form": "WWLDWW",
+                            "form": "WLDWWW",
                             "all": {
                                 "played": 22,
                                 "win": 13,
@@ -33,8 +33,8 @@
                                 "name": "Wolverhampton Wanderers"
                             },
                             "points": 42,
-                            "goalsDiff": 15,
-                            "form": "WWDWWD",
+                            "goalsDiff": 14,
+                            "form": "WDWWDL",
                             "all": {
                                 "played": 22,
                                 "win": 12,
@@ -42,7 +42,7 @@
                                 "lose": 4,
                                 "goals": {
                                     "for": 38,
-                                    "against": 23
+                                    "against": 24
                                 }
                             },
                             "highlight": false,
@@ -76,15 +76,15 @@
                             },
                             "points": 42,
                             "goalsDiff": 7,
-                            "form": "WWLWLW",
+                            "form": "WLWLWD",
                             "all": {
                                 "played": 22,
                                 "win": 13,
                                 "draw": 3,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 31,
-                                    "against": 24
+                                    "for": 32,
+                                    "against": 25
                                 }
                             },
                             "highlight": false,
@@ -118,15 +118,15 @@
                             },
                             "points": 35,
                             "goalsDiff": 13,
-                            "form": "WDWLDL",
+                            "form": "DWLDLW",
                             "all": {
                                 "played": 22,
                                 "win": 11,
                                 "draw": 6,
                                 "lose": 5,
                                 "goals": {
-                                    "for": 39,
-                                    "against": 26
+                                    "for": 40,
+                                    "against": 27
                                 }
                             },
                             "highlight": false,
@@ -180,15 +180,15 @@
                                 "name": "Norwich City"
                             },
                             "points": 32,
-                            "goalsDiff": 10,
-                            "form": "WDDDDD",
+                            "goalsDiff": 11,
+                            "form": "DDDDDW",
                             "all": {
                                 "played": 22,
                                 "win": 9,
                                 "draw": 5,
                                 "lose": 8,
                                 "goals": {
-                                    "for": 43,
+                                    "for": 44,
                                     "against": 33
                                 }
                             },
@@ -223,15 +223,15 @@
                             },
                             "points": 32,
                             "goalsDiff": 5,
-                            "form": "WDDLLW",
+                            "form": "DDLLWL",
                             "all": {
                                 "played": 22,
                                 "win": 8,
                                 "draw": 8,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 30,
-                                    "against": 25
+                                    "for": 31,
+                                    "against": 26
                                 }
                             },
                             "highlight": false,
@@ -244,15 +244,15 @@
                             },
                             "points": 32,
                             "goalsDiff": 2,
-                            "form": "WDWDWL",
+                            "form": "DWDWLW",
                             "all": {
                                 "played": 22,
                                 "win": 8,
                                 "draw": 8,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 25,
-                                    "against": 23
+                                    "for": 26,
+                                    "against": 24
                                 }
                             },
                             "highlight": false,
@@ -286,7 +286,7 @@
                             },
                             "points": 29,
                             "goalsDiff": -1,
-                            "form": "DWLLWL",
+                            "form": "WLLWLL",
                             "all": {
                                 "played": 22,
                                 "win": 8,
@@ -307,15 +307,15 @@
                             },
                             "points": 29,
                             "goalsDiff": -3,
-                            "form": "DWWLDL",
+                            "form": "WWLDLL",
                             "all": {
                                 "played": 22,
                                 "win": 8,
                                 "draw": 5,
                                 "lose": 9,
                                 "goals": {
-                                    "for": 30,
-                                    "against": 33
+                                    "for": 31,
+                                    "against": 34
                                 }
                             },
                             "highlight": false,
@@ -391,15 +391,15 @@
                             },
                             "points": 21,
                             "goalsDiff": -15,
-                            "form": "LLDLWD",
+                            "form": "LDLWDD",
                             "all": {
                                 "played": 22,
                                 "win": 5,
                                 "draw": 6,
                                 "lose": 11,
                                 "goals": {
-                                    "for": 21,
-                                    "against": 36
+                                    "for": 22,
+                                    "against": 37
                                 }
                             },
                             "highlight": false,
@@ -433,15 +433,15 @@
                             },
                             "points": 19,
                             "goalsDiff": -17,
-                            "form": "LLDDWW",
+                            "form": "LDDWWD",
                             "all": {
                                 "played": 22,
                                 "win": 4,
                                 "draw": 7,
                                 "lose": 11,
                                 "goals": {
-                                    "for": 19,
-                                    "against": 36
+                                    "for": 20,
+                                    "against": 37
                                 }
                             },
                             "highlight": false,
@@ -475,15 +475,15 @@
                             },
                             "points": 17,
                             "goalsDiff": -13,
-                            "form": "DLWDDL",
+                            "form": "LWDDLD",
                             "all": {
                                 "played": 22,
                                 "win": 2,
                                 "draw": 11,
                                 "lose": 9,
                                 "goals": {
-                                    "for": 29,
-                                    "against": 42
+                                    "for": 30,
+                                    "against": 43
                                 }
                             },
                             "highlight": false,
