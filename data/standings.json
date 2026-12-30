@@ -11,17 +11,17 @@
                             "team": {
                                 "name": "Middlesbrough"
                             },
-                            "points": 45,
-                            "goalsDiff": 16,
-                            "form": "LDWWWL",
+                            "points": 48,
+                            "goalsDiff": 17,
+                            "form": "DWWWLW",
                             "all": {
-                                "played": 23,
-                                "win": 13,
+                                "played": 24,
+                                "win": 14,
                                 "draw": 6,
                                 "lose": 4,
                                 "goals": {
-                                    "for": 41,
-                                    "against": 25
+                                    "for": 44,
+                                    "against": 27
                                 }
                             },
                             "highlight": false,
@@ -30,15 +30,36 @@
                         {
                             "rank": 2,
                             "team": {
+                                "name": "Stoke City"
+                            },
+                            "points": 45,
+                            "goalsDiff": 9,
+                            "form": "WLWDLW",
+                            "all": {
+                                "played": 24,
+                                "win": 14,
+                                "draw": 3,
+                                "lose": 7,
+                                "goals": {
+                                    "for": 36,
+                                    "against": 27
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Blackburn Rovers (A)"
+                        },
+                        {
+                            "rank": 3,
+                            "team": {
                                 "name": "Wolverhampton Wanderers"
                             },
-                            "points": 43,
+                            "points": 44,
                             "goalsDiff": 14,
-                            "form": "DWWDLD",
+                            "form": "WWDLDD",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 12,
-                                "draw": 7,
+                                "draw": 8,
                                 "lose": 4,
                                 "goals": {
                                     "for": 40,
@@ -49,46 +70,25 @@
                             "nextUp": "Bristol City (A)"
                         },
                         {
-                            "rank": 3,
+                            "rank": 4,
                             "team": {
                                 "name": "West Bromwich Albion"
                             },
                             "points": 43,
-                            "goalsDiff": 14,
-                            "form": "WWDLWD",
+                            "goalsDiff": 8,
+                            "form": "WDLWDL",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 12,
                                 "draw": 7,
-                                "lose": 4,
+                                "lose": 5,
                                 "goals": {
                                     "for": 34,
-                                    "against": 20
+                                    "against": 26
                                 }
                             },
                             "highlight": false,
                             "nextUp": "Southampton (H)"
-                        },
-                        {
-                            "rank": 4,
-                            "team": {
-                                "name": "Stoke City"
-                            },
-                            "points": 42,
-                            "goalsDiff": 6,
-                            "form": "LWLWDL",
-                            "all": {
-                                "played": 23,
-                                "win": 13,
-                                "draw": 3,
-                                "lose": 7,
-                                "goals": {
-                                    "for": 33,
-                                    "against": 27
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Blackburn Rovers (A)"
                         },
                         {
                             "rank": 5,
@@ -96,16 +96,16 @@
                                 "name": "Birmingham City"
                             },
                             "points": 39,
-                            "goalsDiff": 13,
-                            "form": "LLDWLW",
+                            "goalsDiff": 12,
+                            "form": "LDWLWL",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 11,
                                 "draw": 6,
-                                "lose": 6,
+                                "lose": 7,
                                 "goals": {
-                                    "for": 39,
-                                    "against": 26
+                                    "for": 42,
+                                    "against": 30
                                 }
                             },
                             "highlight": false,
@@ -114,39 +114,18 @@
                         {
                             "rank": 6,
                             "team": {
-                                "name": "Swansea City"
-                            },
-                            "points": 36,
-                            "goalsDiff": 7,
-                            "form": "WWLDDD",
-                            "all": {
-                                "played": 23,
-                                "win": 10,
-                                "draw": 6,
-                                "lose": 7,
-                                "goals": {
-                                    "for": 37,
-                                    "against": 30
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Portsmouth (A)"
-                        },
-                        {
-                            "rank": 7,
-                            "team": {
                                 "name": "West Ham United"
                             },
-                            "points": 35,
-                            "goalsDiff": 16,
-                            "form": "WDLWWD",
+                            "points": 38,
+                            "goalsDiff": 19,
+                            "form": "DLWWDW",
                             "all": {
-                                "played": 23,
-                                "win": 9,
+                                "played": 24,
+                                "win": 10,
                                 "draw": 8,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 45,
+                                    "for": 48,
                                     "against": 29
                                 }
                             },
@@ -154,42 +133,63 @@
                             "nextUp": "Cardiff City (A)"
                         },
                         {
-                            "rank": 8,
+                            "rank": 7,
                             "team": {
-                                "name": "Southampton"
+                                "name": "Swansea City"
                             },
-                            "points": 35,
-                            "goalsDiff": 12,
-                            "form": "WLDLWL",
+                            "points": 37,
+                            "goalsDiff": 7,
+                            "form": "WLDDDD",
                             "all": {
-                                "played": 23,
-                                "win": 11,
-                                "draw": 6,
-                                "lose": 6,
+                                "played": 24,
+                                "win": 10,
+                                "draw": 7,
+                                "lose": 7,
                                 "goals": {
-                                    "for": 41,
-                                    "against": 29
+                                    "for": 39,
+                                    "against": 32
                                 }
                             },
                             "highlight": false,
-                            "nextUp": "West Bromwich Albion (A)"
+                            "nextUp": "Portsmouth (A)"
+                        },
+                        {
+                            "rank": 8,
+                            "team": {
+                                "name": "Norwich City"
+                            },
+                            "points": 36,
+                            "goalsDiff": 12,
+                            "form": "DDDWDW",
+                            "all": {
+                                "played": 24,
+                                "win": 10,
+                                "draw": 6,
+                                "lose": 8,
+                                "goals": {
+                                    "for": 46,
+                                    "against": 34
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Derby County (A)"
                         },
                         {
                             "rank": 9,
                             "team": {
                                 "name": "Sheffield United"
                             },
-                            "points": 35,
+                            "points": 36,
                             "goalsDiff": 8,
-                            "form": "DDDWLW",
+                            "form": "DDWLWD",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 9,
-                                "draw": 8,
+                                "draw": 9,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 34,
-                                    "against": 26
+                                    "for": 36,
+                                    "against": 28
                                 }
                             },
                             "highlight": false,
@@ -198,61 +198,61 @@
                         {
                             "rank": 10,
                             "team": {
+                                "name": "Southampton"
+                            },
+                            "points": 35,
+                            "goalsDiff": 9,
+                            "form": "LDLWLL",
+                            "all": {
+                                "played": 24,
+                                "win": 11,
+                                "draw": 6,
+                                "lose": 7,
+                                "goals": {
+                                    "for": 41,
+                                    "against": 32
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "West Bromwich Albion (A)"
+                        },
+                        {
+                            "rank": 11,
+                            "team": {
                                 "name": "Wrexham"
                             },
                             "points": 35,
-                            "goalsDiff": 3,
-                            "form": "WDWLWW",
+                            "goalsDiff": 2,
+                            "form": "DWLWWL",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 9,
                                 "draw": 8,
-                                "lose": 6,
+                                "lose": 7,
                                 "goals": {
                                     "for": 28,
-                                    "against": 25
+                                    "against": 26
                                 }
                             },
                             "highlight": false,
                             "nextUp": "Middlesbrough (H)"
                         },
                         {
-                            "rank": 11,
-                            "team": {
-                                "name": "Norwich City"
-                            },
-                            "points": 33,
-                            "goalsDiff": 11,
-                            "form": "DDDDWD",
-                            "all": {
-                                "played": 23,
-                                "win": 9,
-                                "draw": 6,
-                                "lose": 8,
-                                "goals": {
-                                    "for": 45,
-                                    "against": 34
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Derby County (A)"
-                        },
-                        {
                             "rank": 12,
                             "team": {
                                 "name": "Queens Park Rangers"
                             },
-                            "points": 33,
+                            "points": 34,
                             "goalsDiff": 5,
-                            "form": "DLLWLD",
+                            "form": "LLWLDD",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 8,
-                                "draw": 9,
+                                "draw": 10,
                                 "lose": 6,
                                 "goals": {
-                                    "for": 32,
-                                    "against": 27
+                                    "for": 34,
+                                    "against": 29
                                 }
                             },
                             "highlight": false,
@@ -264,16 +264,16 @@
                                 "name": "Bolton Wanderers"
                             },
                             "points": 33,
-                            "goalsDiff": -5,
-                            "form": "WWWWLW",
+                            "goalsDiff": -6,
+                            "form": "WWWLWL",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 10,
                                 "draw": 3,
-                                "lose": 10,
+                                "lose": 11,
                                 "goals": {
-                                    "for": 36,
-                                    "against": 41
+                                    "for": 38,
+                                    "against": 44
                                 }
                             },
                             "highlight": false,
@@ -282,39 +282,18 @@
                         {
                             "rank": 14,
                             "team": {
-                                "name": "Portsmouth"
-                            },
-                            "points": 30,
-                            "goalsDiff": -1,
-                            "form": "LLWLLD",
-                            "all": {
-                                "played": 23,
-                                "win": 8,
-                                "draw": 6,
-                                "lose": 9,
-                                "goals": {
-                                    "for": 27,
-                                    "against": 28
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Swansea City (H)"
-                        },
-                        {
-                            "rank": 15,
-                            "team": {
                                 "name": "Blackburn Rovers"
                             },
-                            "points": 29,
-                            "goalsDiff": -5,
-                            "form": "WLDLLL",
+                            "points": 32,
+                            "goalsDiff": -4,
+                            "form": "LDLLLW",
                             "all": {
-                                "played": 23,
-                                "win": 8,
+                                "played": 24,
+                                "win": 9,
                                 "draw": 5,
                                 "lose": 10,
                                 "goals": {
-                                    "for": 31,
+                                    "for": 32,
                                     "against": 36
                                 }
                             },
@@ -322,101 +301,101 @@
                             "nextUp": "Stoke City (H)"
                         },
                         {
-                            "rank": 16,
+                            "rank": 15,
                             "team": {
                                 "name": "Cardiff City"
                             },
-                            "points": 28,
-                            "goalsDiff": -2,
-                            "form": "LWDWWL",
+                            "points": 31,
+                            "goalsDiff": -1,
+                            "form": "WDWWLW",
                             "all": {
-                                "played": 23,
-                                "win": 7,
+                                "played": 24,
+                                "win": 8,
                                 "draw": 7,
                                 "lose": 9,
                                 "goals": {
-                                    "for": 40,
-                                    "against": 42
+                                    "for": 44,
+                                    "against": 45
                                 }
                             },
                             "highlight": true,
                             "nextUp": "West Ham United (H)"
                         },
                         {
-                            "rank": 17,
-                            "team": {
-                                "name": "Charlton Athletic"
-                            },
-                            "points": 28,
-                            "goalsDiff": -8,
-                            "form": "LWLDDW",
-                            "all": {
-                                "played": 23,
-                                "win": 7,
-                                "draw": 7,
-                                "lose": 9,
-                                "goals": {
-                                    "for": 24,
-                                    "against": 32
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Bolton Wanderers (H)"
-                        },
-                        {
-                            "rank": 18,
+                            "rank": 16,
                             "team": {
                                 "name": "Millwall"
                             },
-                            "points": 27,
-                            "goalsDiff": -5,
-                            "form": "LWDDDW",
+                            "points": 30,
+                            "goalsDiff": -3,
+                            "form": "WDDDWW",
                             "all": {
-                                "played": 23,
-                                "win": 7,
+                                "played": 24,
+                                "win": 8,
                                 "draw": 6,
                                 "lose": 10,
                                 "goals": {
-                                    "for": 31,
-                                    "against": 36
+                                    "for": 35,
+                                    "against": 38
                                 }
                             },
                             "highlight": false,
                             "nextUp": "Birmingham City (A)"
                         },
                         {
-                            "rank": 19,
+                            "rank": 17,
                             "team": {
-                                "name": "Lincoln City"
+                                "name": "Portsmouth"
                             },
-                            "points": 22,
-                            "goalsDiff": -15,
-                            "form": "DLWDDD",
+                            "points": 30,
+                            "goalsDiff": -3,
+                            "form": "LWLLDL",
                             "all": {
-                                "played": 23,
-                                "win": 5,
-                                "draw": 7,
-                                "lose": 11,
+                                "played": 24,
+                                "win": 8,
+                                "draw": 6,
+                                "lose": 10,
                                 "goals": {
-                                    "for": 22,
-                                    "against": 37
+                                    "for": 29,
+                                    "against": 32
                                 }
                             },
                             "highlight": false,
-                            "nextUp": "Watford (A)"
+                            "nextUp": "Swansea City (H)"
                         },
                         {
-                            "rank": 20,
+                            "rank": 18,
+                            "team": {
+                                "name": "Charlton Athletic"
+                            },
+                            "points": 28,
+                            "goalsDiff": -9,
+                            "form": "WLDDWL",
+                            "all": {
+                                "played": 24,
+                                "win": 7,
+                                "draw": 7,
+                                "lose": 10,
+                                "goals": {
+                                    "for": 24,
+                                    "against": 33
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Bolton Wanderers (H)"
+                        },
+                        {
+                            "rank": 19,
                             "team": {
                                 "name": "Watford"
                             },
-                            "points": 21,
+                            "points": 22,
                             "goalsDiff": -16,
-                            "form": "DLDLWD",
+                            "form": "LDLWDD",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 5,
-                                "draw": 6,
+                                "draw": 7,
                                 "lose": 12,
                                 "goals": {
                                     "for": 26,
@@ -427,21 +406,42 @@
                             "nextUp": "Lincoln City (H)"
                         },
                         {
+                            "rank": 20,
+                            "team": {
+                                "name": "Lincoln City"
+                            },
+                            "points": 22,
+                            "goalsDiff": -16,
+                            "form": "LWDDDL",
+                            "all": {
+                                "played": 24,
+                                "win": 5,
+                                "draw": 7,
+                                "lose": 12,
+                                "goals": {
+                                    "for": 22,
+                                    "against": 38
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Watford (A)"
+                        },
+                        {
                             "rank": 21,
                             "team": {
                                 "name": "Derby County"
                             },
-                            "points": 20,
+                            "points": 21,
                             "goalsDiff": -17,
-                            "form": "DDWWDD",
+                            "form": "DWWDDD",
                             "all": {
-                                "played": 23,
+                                "played": 24,
                                 "win": 4,
-                                "draw": 8,
+                                "draw": 9,
                                 "lose": 11,
                                 "goals": {
-                                    "for": 21,
-                                    "against": 38
+                                    "for": 23,
+                                    "against": 40
                                 }
                             },
                             "highlight": false,
@@ -450,39 +450,18 @@
                         {
                             "rank": 22,
                             "team": {
-                                "name": "Bristol City"
-                            },
-                            "points": 20,
-                            "goalsDiff": -21,
-                            "form": "LLLLLD",
-                            "all": {
-                                "played": 23,
-                                "win": 5,
-                                "draw": 5,
-                                "lose": 13,
-                                "goals": {
-                                    "for": 21,
-                                    "against": 42
-                                }
-                            },
-                            "highlight": false,
-                            "nextUp": "Wolverhampton Wanderers (H)"
-                        },
-                        {
-                            "rank": 23,
-                            "team": {
                                 "name": "Burnley"
                             },
-                            "points": 17,
-                            "goalsDiff": -14,
-                            "form": "WDDLDL",
+                            "points": 20,
+                            "goalsDiff": -13,
+                            "form": "DDLDLW",
                             "all": {
-                                "played": 23,
-                                "win": 2,
+                                "played": 24,
+                                "win": 3,
                                 "draw": 11,
                                 "lose": 10,
                                 "goals": {
-                                    "for": 31,
+                                    "for": 32,
                                     "against": 45
                                 }
                             },
@@ -490,20 +469,41 @@
                             "nextUp": "Queens Park Rangers (A)"
                         },
                         {
+                            "rank": 23,
+                            "team": {
+                                "name": "Bristol City"
+                            },
+                            "points": 20,
+                            "goalsDiff": -24,
+                            "form": "LLLLDL",
+                            "all": {
+                                "played": 24,
+                                "win": 5,
+                                "draw": 5,
+                                "lose": 14,
+                                "goals": {
+                                    "for": 21,
+                                    "against": 45
+                                }
+                            },
+                            "highlight": false,
+                            "nextUp": "Wolverhampton Wanderers (H)"
+                        },
+                        {
                             "rank": 24,
                             "team": {
                                 "name": "Preston North End"
                             },
-                            "points": 16,
-                            "goalsDiff": -16,
-                            "form": "DDLLDD",
+                            "points": 19,
+                            "goalsDiff": -10,
+                            "form": "DLLDDW",
                             "all": {
-                                "played": 23,
-                                "win": 3,
+                                "played": 24,
+                                "win": 4,
                                 "draw": 7,
                                 "lose": 13,
                                 "goals": {
-                                    "for": 23,
+                                    "for": 29,
                                     "against": 39
                                 }
                             },
